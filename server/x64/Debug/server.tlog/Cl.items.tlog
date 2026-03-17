@@ -1,0 +1,12 @@
+G:\boost.asio_data\server\server\AsioIOServicePool.cpp;G:\boost.asio_data\server\server\x64\Debug\AsioIOServicePool.obj
+G:\boost.asio_data\server\server\base64.cpp;G:\boost.asio_data\server\server\x64\Debug\base64.obj
+G:\boost.asio_data\server\server\ConfigMgr.cpp;G:\boost.asio_data\server\server\x64\Debug\ConfigMgr.obj
+G:\boost.asio_data\server\server\CServer.cpp;G:\boost.asio_data\server\server\x64\Debug\CServer.obj
+G:\boost.asio_data\server\server\CSession.cpp;G:\boost.asio_data\server\server\x64\Debug\CSession.obj
+G:\boost.asio_data\server\server\FileSystem.cpp;G:\boost.asio_data\server\server\x64\Debug\FileSystem.obj
+G:\boost.asio_data\server\server\FileWorker.cpp;G:\boost.asio_data\server\server\x64\Debug\FileWorker.obj
+G:\boost.asio_data\server\server\LogicSystem.cpp;G:\boost.asio_data\server\server\x64\Debug\LogicSystem.obj
+G:\boost.asio_data\server\server\LogicWorker.cpp;G:\boost.asio_data\server\server\x64\Debug\LogicWorker.obj
+G:\boost.asio_data\server\server\MsgNode.cpp;G:\boost.asio_data\server\server\x64\Debug\MsgNode.obj
+G:\boost.asio_data\server\server\server.cpp;G:\boost.asio_data\server\server\x64\Debug\server.obj
+G:\boost.asio_data\server\server\UserMgr.cpp;G:\boost.asio_data\server\server\x64\Debug\UserMgr.obj
